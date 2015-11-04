@@ -11,3 +11,7 @@ Set up in Desktopボタンをクリック。その時Githubのdesktopを開い�
 3.Hello World
 
 作成したhtml、css、js、imagesのファイルを作成したリポジトリ内のディレクトリにコピーする。
+
+4.Commit &sync
+
+リポジトリに入り、変化を委任し、同期ボタンを押す。
