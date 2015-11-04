@@ -8,6 +8,6 @@ GitHubの頭の上やユーザー名がGitHubの上のあなたのユーザ名�
 
 Set up in Desktopボタンをクリック。その時Githubのdesktopを開いてプロジェクトをセーブする
 
-3. Hello World
+3.Hello World
 
 作成したhtml、css、js、imagesのファイルを作成したリポジトリ内のディレクトリにコピーする。
