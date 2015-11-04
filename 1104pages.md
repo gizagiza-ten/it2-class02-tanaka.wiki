@@ -9,7 +9,7 @@ GitHubの頭の上やユーザー名がGitHubの上のあなたのユーザ名�
 Set up in Desktopボタンをクリック。その時Githubのdesktopを開いてプロジェクトをセーブする
 
 3.Hello World
-
+テキストエディットソフトを起動し、htmlファイルを作成する。
 作成したhtml、css、js、imagesのファイルを作成したリポジトリ内のディレクトリにコピーする。
 
 4.Commit &sync
