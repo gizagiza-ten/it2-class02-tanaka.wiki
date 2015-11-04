@@ -4,6 +4,10 @@ GitHubの頭の上やユーザー名がGitHubの上のあなたのユーザ名�
 
 リポジトリの最初の部分は、正確にあなたのユーザ名と一致しない場合、それは動作するので、そのを権利を取得することを確認することはありません。
 
+2.Clone the repository
+
+Set up in Desktopボタンをクリック。その時Githubのdesktopを開いてプロジェクトをセーブする
+
 3. Hello World
 
 作成したhtml、css、js、imagesのファイルを作成したリポジトリ内のディレクトリにコピーする。
