@@ -17,6 +17,6 @@ Set up in Desktopボタンをクリック。その時Githubのdesktopを開い�
 
 リポジトリに入り、変化を委任し、同期ボタンを押す。
 
-5.  ...and youre done!
+5....and youre done!
 
 ブラウザを開いて[http://username.github.io](http://username.github.io)を開く　
