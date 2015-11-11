@@ -19,4 +19,4 @@ Set up in Desktopボタンをクリック。その時Githubのdesktopを開い�
 
 5. ...and youre done!
 
-ブラウザを開いてhttp://username.github.ioに飛ぶ。
+ブラウザを開いてhttp://username.github.io　に飛ぶ。
