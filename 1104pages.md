@@ -19,4 +19,4 @@ Set up in Desktopボタンをクリック。その時Githubのdesktopを開い�
 
 5. ...and youre done!
 
-ブラウザを開いて　http://username.github.io　を開く　
+ブラウザを開いて[http://username.github.io](http://username.github.io)を開く　
