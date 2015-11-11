@@ -16,3 +16,7 @@ Set up in Desktopボタンをクリック。その時Githubのdesktopを開い�
 4.Commit &sync
 
 リポジトリに入り、変化を委任し、同期ボタンを押す。
+
+5. ...and youre done!
+
+http://username.github.ioを開いてこのページに飛ぶ。
